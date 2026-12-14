@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# ---- Personal / biometric data (never commit) ----
+# Face photos of enrolled people and their face embeddings
+Database/
+embeddings/
+embeddings_*/
+*.npy
+
+# ---- Run outputs ----
+output_results/
+test/
+runs/
+
+# ---- Models and build artifacts (large; distribute separately) ----
+*.pt
+*.onnx
+*.engine
+*.whl
+trt_engine_cache/
+
+# ---- Sample images ----
+*.jpg
+*.jpeg
+*.png
+*.jfif
+
+# ---- Vendored third-party repo ----
+yolov8_tracking/

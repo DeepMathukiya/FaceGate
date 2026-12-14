@@ -1,0 +1,23 @@
+# Python 3.11 (the bundled TensorRT wheel is built for cp311 / win_amd64)
+#
+# Install PyTorch with CUDA first, matching your CUDA version, e.g.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# then:
+#   pip install -r requirements.txt
+
+# Person detection + tracking (YOLOv8, BoT-SORT)
+ultralytics>=8.3,<9
+lapx>=0.5.5            # linear assignment used by the Ultralytics trackers
+
+# Face detection + recognition (buffalo_l model pack)
+insightface==0.7.3
+onnxruntime-gpu>=1.18,<2   # CUDA / TensorRT execution providers; do not also install plain onnxruntime
+
+# TensorRT (optional: only needed to build/run *.engine files and the
+# TensorrtExecutionProvider). Must match your CUDA + GPU driver.
+tensorrt>=10.0,<11
+
+# Core
+numpy>=1.24,<2
+opencv-python>=4.8
+scikit-learn>=1.3
